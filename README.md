@@ -128,10 +128,27 @@ MathDial's CC BY-SA 4.0).
 Citation metadata is in [`CITATION.cff`](CITATION.cff):
 
 ```bibtex
-@inproceedings{lee2026misconceptdialogue,
-  title={{MisconceptDialogue}: Evaluation Criteria Shape Measured Success in {LLM} Math Tutoring},
-  author={Lee, Woojin and Woo, Yoonkyu and Kim, Jinah and Gwon, Hyeok-Min and Huang, Jin-Xia},
-  booktitle={Proceedings of the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing (AACL-IJCNLP 2026)},
-  year={2026}
+@inproceedings{lee-etal-2026-misconceptdialogue,
+    title = "{M}isconcept{D}ialogue: Evaluation Criteria Shape Measured Success in {LLM} Math Tutoring",
+    author = "Lee, Woojin  and
+      Woo, Yoonkyu  and
+      Kim, Jinah  and
+      Gwon, Hyeok-Min  and
+      Huang, Jin-Xia",
+    editor = "Zhang, Yue  and
+      Xu, Ruifeng  and
+      Purwarianti, Ayu  and
+      Rong, Tong  and
+      Suzuki, Jun",
+    booktitle = "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the {A}sia-Pacific Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = nov,
+    year = "2026",
+    address = "Hengqin, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.aacl-long.112/",
+    doi = "10.18653/2026.aacl-long.112",
+    pages = "2454--2473",
+    ISBN = "979-8-89176-439-2",
+    abstract = "Large language models are increasingly used as math tutors, raising two questions: can a single LLM detect a student{'}s error, diagnose the underlying misconception, and remediate it through multi-turn dialogue{---}and can we trust the numbers that report how well it does? We address both with MisconceptDialogue, a fully automated framework that runs the full pipeline on five open-weight LLM tutors (7B{--}14B) interacting with LLM-simulated students over 5,000+ dialogues{---}a deliberately simulated protocol (paired conditions, a wrong-diagnosis control unsafe with real learners, scale) whose results do not establish real-student learning. On measurement, our headline finding is uncomfortable for the field: benchmark-style exact-match scoring common in standard math NLP{---}a lower-bound stress test{---}reports 42.1{\%} measured Remediation Success Rate on identical dialogues where a human-calibrated LLM-as-judge reports 81.3{\%}, a 39.2 percentage-point spread larger than the combined effects of tutor model, teaching strategy, and supplied diagnostic information. This is not a single-judge artifact: four independent LLM judges and 200 human annotations converge to within a few points ({\ensuremath{\kappa}} up to 0.91). On capability, the verdict is equally striking: the score barely changes whether we tell the tutor the student{'}s actual misconception or a deliberately swapped one{---}under the tested diagnosis-presentation format, these tutors show little evidence of reliably conditioning on the diagnostic information they are handed. For LLM tutoring evaluation to mature, multi-criterion scoring with multi-judge convergence and human anchoring should become standard practice{---}and the measurement question deserves as much scrutiny as the capability question it claims to answer."
 }
 ```
