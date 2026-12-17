@@ -50,5 +50,16 @@ preferred-citation:
       family-names: Gwon
     - given-names: Jin-Xia
       family-names: Huang
-  collection-title: "Proceedings of the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing (AACL-IJCNLP 2026)"
+  collection-title: "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  publisher:
+    name: "Association for Computational Linguistics"
+  conference:
+    name: "AACL-IJCNLP 2026"
+    city: "Hengqin"
+    country: CN
+  month: 11
   year: 2026
+  start: 2454
+  end: 2473
+  doi: "10.18653/2026.aacl-long.112"
+  url: "https://aclanthology.org/2026.aacl-long.112/"
